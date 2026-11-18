@@ -258,8 +258,7 @@ const projectDefinitions = [
     title: "MTO CÁMARA DE REP MODULAR Y DIGESTORES",
     slug: "mto-camara-rep-modular-y-digestores",
     excelRow: 43,
-    isNew: true,
-    manualThumbnail: "/images/hero-construction.png"
+    folder: "mto-camara-rep-modular-y-digestores"
   },
   {
     order: 25,

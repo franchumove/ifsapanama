@@ -616,8 +616,18 @@ export const projects: (Project & { isDesarrolloMenor?: boolean })[] = [
     "typeLabel": "INFRAESTRUCTURA INDUSTRIAL",
     "isDesarrolloMenor": false,
     "location": "PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES JD2",
-    "thumbnail": "/images/hero-construction.png",
-    "gallery": [],
+    "thumbnail": "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-1.jpg",
+    "gallery": [
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-1.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-2.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-3.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-4.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-5.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-6.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-7.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-8.jpg",
+      "/images/projects/mto-camara-rep-modular-y-digestores/mto-camara-rep-modular-y-digestores-9.jpg"
+    ],
     "challenge": "",
     "solution": "",
     "scope": [
