@@ -636,8 +636,15 @@ export const projects: (Project & { isDesarrolloMenor?: boolean })[] = [
     "typeLabel": "INFRAESTRUCTURA INDUSTRIAL",
     "isDesarrolloMenor": false,
     "location": "PLANTA DE TRATAMIENTO DE AGUAS RESIDUALES JD2",
-    "thumbnail": "/images/hero-construction.png",
-    "gallery": [],
+    "thumbnail": "/images/projects/mto-de-cubiertas/mto-de-cubiertas-1.jpg",
+    "gallery": [
+      "/images/projects/mto-de-cubiertas/mto-de-cubiertas-1.jpg",
+      "/images/projects/mto-de-cubiertas/mto-de-cubiertas-2.jpg",
+      "/images/projects/mto-de-cubiertas/mto-de-cubiertas-3.jpg",
+      "/images/projects/mto-de-cubiertas/mto-de-cubiertas-4.jpg",
+      "/images/projects/mto-de-cubiertas/mto-de-cubiertas-5.jpg",
+      "/images/projects/mto-de-cubiertas/mto-de-cubiertas-6.jpg"
+    ],
     "challenge": "",
     "solution": "",
     "scope": [
