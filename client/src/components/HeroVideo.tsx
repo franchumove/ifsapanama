@@ -42,8 +42,7 @@ export function HeroVideo({
         loop
         muted
         playsInline
-        preload="auto"
-        fetchPriority="high"
+        preload="metadata"
         onLoadedData={() => setReady(true)}
         onCanPlay={() => setReady(true)}
         className={`${mediaClass} ${ready ? "opacity-100" : "opacity-0"}`}
