@@ -42,30 +42,30 @@ export function CTASection({
             {title}
           </h2>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mt-8">
-            <Link href={buttonLink} data-testid="link-cta-final">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 mt-8 w-full max-w-xl mx-auto">
+            <Link href={buttonLink} className="w-full sm:w-auto flex justify-center" data-testid="link-cta-final">
               <Button 
                 size="lg" 
-                className="h-16 px-8 font-black text-sm uppercase tracking-widest gap-4 w-full sm:w-auto shadow-2xl transition-all duration-500 bg-[#333333] hover:bg-black text-white border border-white/10 rounded-xl group"
+                className="h-14 sm:h-16 px-6 sm:px-8 font-black text-xs sm:text-sm uppercase tracking-wider sm:tracking-widest gap-3 sm:gap-4 w-full sm:w-auto max-w-sm sm:max-w-none shadow-2xl transition-all duration-500 bg-[#333333] hover:bg-black text-white border border-white/10 rounded-xl group"
                 data-testid="button-cta-final"
               >
                 {buttonText}
-                <ArrowRight className="h-6 w-6 group-hover:translate-x-2 transition-transform" />
+                <ArrowRight className="h-5 w-5 sm:h-6 sm:w-6 group-hover:translate-x-2 transition-transform" />
               </Button>
             </Link>
             
             {showWhatsApp && (
               <WhatsAppLink 
                 message="Hola IFSA PANAMÁ, quiero solicitar una visita técnica para mi proyecto."
-                className="inline-flex w-full sm:w-auto"
+                className="w-full sm:w-auto flex justify-center"
               >
                 <Button
                   size="lg"
-                  className="h-16 px-8 font-black text-sm uppercase tracking-widest gap-4 w-full sm:w-auto shadow-2xl transition-all duration-500 bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-90 text-white border-0 rounded-xl"
+                  className="h-14 sm:h-16 px-6 sm:px-8 font-black text-xs sm:text-sm uppercase tracking-wider sm:tracking-widest gap-3 sm:gap-4 w-full sm:w-auto max-w-sm sm:max-w-none shadow-2xl transition-all duration-500 bg-gradient-to-r from-[#25D366] to-[#128C7E] hover:opacity-90 text-white border-0 rounded-xl"
                   data-testid="button-cta-whatsapp"
                 >
-                  <div className="bg-white rounded-full p-1.5">
-                    <MessageCircle className="h-6 w-6 text-[#25D366] fill-[#25D366]" />
+                  <div className="bg-white rounded-full p-1.5 shrink-0">
+                    <MessageCircle className="h-5 w-5 sm:h-6 sm:w-6 text-[#25D366] fill-[#25D366]" />
                   </div>
                   Hablar por WhatsApp
                 </Button>

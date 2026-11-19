@@ -79,7 +79,7 @@ export default function Servicios() {
                             />
                           </div>
                           <div className="flex-grow min-w-0">
-                            <h3 className="font-heading font-black text-[15px] sm:text-[17px] md:text-[19px] uppercase tracking-tighter leading-[1.1] text-black">
+                            <h3 className="font-heading font-black text-[15px] sm:text-[17px] md:text-[19px] uppercase tracking-tighter leading-[1.1] text-white">
                               {service.title}
                             </h3>
                           </div>

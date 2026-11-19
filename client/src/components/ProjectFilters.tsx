@@ -13,8 +13,7 @@ export function ProjectFilters({ selectedCategory, onCategoryChange }: ProjectFi
   
   return (
     <div 
-      className="flex justify-center flex-wrap gap-[15px] mb-[40px] w-full"
-      style={{ display: "flex", justifyContent: "center", flexWrap: "wrap", gap: "15px", marginBottom: "40px" }}
+      className="flex justify-center flex-wrap gap-2 sm:gap-[15px] mb-8 sm:mb-[40px] w-full px-1"
       data-testid="project-filters"
     >
       <button

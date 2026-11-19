@@ -55,18 +55,17 @@ export default function ProyectoDetalle() {
             </Button>
           </Link>
 
-          <h1 className="font-heading font-black text-4xl md:text-6xl text-white uppercase max-w-4xl leading-tight">
+          <h1 className="font-heading font-black text-2xl sm:text-4xl md:text-6xl text-white uppercase max-w-4xl leading-tight">
             {project.title}
           </h1>
         </div>
       </section>
 
       {/* Contenedor Principal (Glassmorphism) */}
-      <section className="bg-[#111111] pb-24 px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#111111] pb-24 px-3 sm:px-6 lg:px-8">
         <div 
-          className="max-w-5xl mx-auto relative rounded-2xl p-6 md:p-12"
+          className="max-w-5xl mx-auto relative rounded-2xl p-4 sm:p-6 md:p-12 -mt-16 sm:-mt-24"
           style={{ 
-            marginTop: "-100px", 
             background: "rgba(255, 255, 255, 0.05)", 
             backdropFilter: "blur(10px)", 
             WebkitBackdropFilter: "blur(10px)",
@@ -76,25 +75,24 @@ export default function ProyectoDetalle() {
         >
           {/* Ficha Técnica (Tarjeta Carpeta) */}
           <div 
-            className="mb-12"
+            className="mb-8 sm:mb-12 p-4 sm:p-6"
             style={{
               backgroundColor: "#E5E5E5",
-              padding: "25px",
-              clipPath: "polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 30px) 100%, 0 100%)"
+              clipPath: "polygon(0 0, 100% 0, 100% calc(100% - 25px), calc(100% - 25px) 100%, 0 100%)"
             }}
           >
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
               <div>
                 <p className="text-xs text-gray-500 font-bold uppercase mb-1">Cliente</p>
-                <p className="text-black font-black uppercase text-sm md:text-base">{project.client || "Corporativo"}</p>
+                <p className="text-black font-black uppercase text-sm md:text-base break-words">{project.client || "Corporativo"}</p>
               </div>
               <div>
                 <p className="text-xs text-gray-500 font-bold uppercase mb-1">Ubicación</p>
-                <p className="text-black font-black uppercase text-sm md:text-base">{project.location || "Panamá"}</p>
+                <p className="text-black font-black uppercase text-sm md:text-base break-words">{project.location || "Panamá"}</p>
               </div>
               <div>
                 <p className="text-xs text-gray-500 font-bold uppercase mb-1">Categoría</p>
-                <p className="text-[#FF6600] font-black uppercase text-sm md:text-base">{project.typeLabel}</p>
+                <p className="text-[#FF6600] font-black uppercase text-sm md:text-base break-words">{project.typeLabel}</p>
               </div>
             </div>
           </div>
@@ -102,8 +100,8 @@ export default function ProyectoDetalle() {
           {/* Descripción Técnica: Solo Alcance */}
           <div className="space-y-8 mb-12">
             <div>
-              <h2 className="text-white font-bold text-xl mb-4 uppercase">Alcance</h2>
-              <div className="text-gray-300 leading-relaxed space-y-4">
+              <h2 className="text-white font-bold text-lg sm:text-xl mb-4 uppercase">Alcance</h2>
+              <div className="text-gray-300 leading-relaxed space-y-4 text-sm sm:text-base">
                 {Array.isArray(project.scope) && project.scope.length > 0 ? (
                   project.scope.map((item, index) => (
                     <p key={index} className="leading-relaxed">
@@ -120,11 +118,11 @@ export default function ProyectoDetalle() {
           {/* Galería */}
           {project.gallery && project.gallery.length > 0 && (
             <div className="mb-16">
-              <h2 className="text-white font-bold text-xl mb-6 uppercase">Galería del Proceso</h2>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4">
+              <h2 className="text-white font-bold text-lg sm:text-xl mb-6 uppercase">Galería del Proceso</h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {project.gallery.map((img, idx) => (
-                  <div key={idx} className="aspect-video overflow-hidden" style={{ borderRadius: "8px" }}>
-                    <img src={img} alt={`Galería ${idx + 1}`} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                  <div key={idx} className="aspect-video overflow-hidden rounded-lg">
+                    <img src={img} alt={`Galería ${idx + 1}`} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
                   </div>
                 ))}
               </div>
@@ -132,17 +130,17 @@ export default function ProyectoDetalle() {
           )}
 
           {/* Llamado a la Acción (Final) */}
-          <div className="bg-black p-8 md:p-12 text-center rounded-xl border border-white/10">
-            <h3 className="text-white font-black text-2xl md:text-3xl uppercase mb-6">
+          <div className="bg-black p-6 sm:p-8 md:p-12 text-center rounded-xl border border-white/10">
+            <h3 className="text-white font-black text-xl sm:text-2xl md:text-3xl uppercase mb-6 leading-tight">
               SI TU OBRA NO PUEDE FALLAR, EMPECEMOS CON UNA VISITA TÉCNICA
             </h3>
             <div className="flex justify-center">
               <WhatsAppLink
                 message={`Hola IFSA PANAMÁ, vi el proyecto "${project.title}" y me gustaría solicitar información similar.`}
-                className="inline-flex"
+                className="w-full sm:w-auto inline-flex justify-center"
               >
-                <Button className="bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold px-8 py-6 rounded-md gap-3 text-lg flex items-center">
-                  <MessageCircle className="h-6 w-6" />
+                <Button className="bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold px-6 sm:px-8 py-4 sm:py-6 rounded-md gap-3 text-sm sm:text-base md:text-lg flex items-center justify-center w-full sm:w-auto">
+                  <MessageCircle className="h-5 w-5 sm:h-6 sm:w-6 shrink-0" />
                   HABLAR POR WHATSAPP
                 </Button>
               </WhatsAppLink>

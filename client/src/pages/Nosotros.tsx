@@ -84,12 +84,12 @@ function LightPrincipleCard({
             alt=""
             className="w-9 h-9 sm:w-10 sm:h-10 object-contain shrink-0"
           />
-          <h3 className="font-heading font-black text-[11px] sm:text-xs uppercase tracking-tight text-black leading-tight">
+          <h3 className="font-heading font-black text-xs sm:text-xs uppercase tracking-tight text-white leading-tight break-words">
             {title}
           </h3>
         </div>
       </div>
-      <p className="px-3 sm:px-4 pb-4 sm:pb-5 text-[10px] sm:text-[11px] text-zinc-800 leading-relaxed flex-1">
+      <p className="px-3 sm:px-4 pb-4 sm:pb-5 text-[11px] sm:text-xs text-zinc-800 leading-relaxed flex-1">
         {description}
       </p>
     </article>
@@ -198,7 +198,7 @@ export default function Nosotros() {
                 <img
                     src="/images/ifsa-logo.png"
                     alt="IFSA Panama Logo"
-                    className="w-full max-w-[300px] lg:max-w-[400px] ml-auto lg:translate-x-8 object-contain drop-shadow-xl brightness-0 invert"
+                    className="w-full max-w-[260px] sm:max-w-[300px] lg:max-w-[400px] mx-auto lg:ml-auto lg:translate-x-8 object-contain drop-shadow-xl brightness-0 invert"
                     loading="lazy"
                   />
               </section>
