@@ -304,6 +304,7 @@
     @apply relative w-full overflow-hidden border border-white/10;
     border-radius: 1.25rem;
     clip-path: polygon(0 0, 75% 0, 76% 15px, 100% 15px, 100% 100%, 0 100%);
+    max-width: 100%;
   }
 
   @media (min-width: 640px) {
@@ -321,6 +322,8 @@
   /* Móvil: bajar contenido debajo de la pestaña del PNG */
   .folder-inner {
     padding: 7rem 15px 1.5rem;
+    max-width: 100%;
+    overflow-x: hidden;
   }
 
   /* Tablet — restaurar espacio previo (sm:pt-24 / sm:pt-32) */

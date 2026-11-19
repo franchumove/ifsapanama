@@ -71,7 +71,7 @@ function LightPrincipleCard({
 }) {
   return (
     <article
-      className="flex flex-col h-full overflow-hidden rounded-xl border border-black/10 bg-[#d4d4d4] shadow-md"
+      className="flex flex-col h-full overflow-hidden rounded-xl border border-black/10 bg-[#d4d4d4] shadow-md w-full"
       style={{ clipPath: CARD_CLIP_BOTTOM }}
     >
       <div className="p-2.5 sm:p-3">
@@ -82,14 +82,14 @@ function LightPrincipleCard({
           <img
             src={icon}
             alt=""
-            className="w-9 h-9 sm:w-10 sm:h-10 object-contain shrink-0"
+            className="w-8 h-8 sm:w-10 sm:h-10 object-contain shrink-0"
           />
-          <h3 className="font-heading font-black text-xs sm:text-xs uppercase tracking-tight text-white leading-tight break-words">
+          <h3 className="font-heading font-black text-xs uppercase tracking-tight text-white leading-tight break-words flex-1 min-w-0">
             {title}
           </h3>
         </div>
       </div>
-      <p className="px-3 sm:px-4 pb-4 sm:pb-5 text-[11px] sm:text-xs text-zinc-800 leading-relaxed flex-1">
+      <p className="px-3 sm:px-4 pb-4 sm:pb-5 text-xs text-zinc-800 leading-relaxed flex-1">
         {description}
       </p>
     </article>
@@ -207,7 +207,7 @@ export default function Nosotros() {
                 <SectionTitle id="principios-operativos">
                   Principios operativos
                 </SectionTitle>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
                   {operationalPrinciples.map((p) => (
                     <LightPrincipleCard key={p.title} {...p} />
                   ))}
