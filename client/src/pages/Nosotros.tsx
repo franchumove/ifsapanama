@@ -110,28 +110,28 @@ function CompactWideCard({
 }) {
   return (
     <article
-      className="overflow-hidden rounded-xl bg-[#d4d4d4] border border-black/10 shadow-lg"
+      className="overflow-hidden rounded-xl bg-[#d4d4d4] border border-black/10 shadow-lg w-full max-w-full"
       style={{ clipPath: CARD_CLIP_BOTTOM }}
     >
-      <div className="flex flex-row items-stretch gap-5 sm:gap-7 p-5 sm:p-7 md:p-8">
+      <div className="flex flex-col sm:flex-row items-center sm:items-stretch gap-4 sm:gap-7 p-4 sm:p-7 md:p-8">
         <div
-          className="shrink-0 w-[32%] sm:w-[35%] aspect-square flex items-center justify-center p-4 sm:p-6 rounded-[10px]"
+          className="shrink-0 w-20 h-20 sm:w-[35%] sm:aspect-square flex items-center justify-center p-3 sm:p-6 rounded-[10px]"
           style={DARK_TILE_STYLE}
         >
           <img
             src={iconSrc}
             alt=""
-            className="w-full max-w-[5.5rem] sm:max-w-[6.5rem] h-auto object-contain"
+            className="w-full max-w-[3.5rem] sm:max-w-[6.5rem] h-auto object-contain"
           />
         </div>
-        <div className="flex-1 min-w-0 flex flex-col justify-center py-1 sm:py-2">
+        <div className="flex-1 min-w-0 flex flex-col justify-center py-1 sm:py-2 text-center sm:text-left">
           <h3
             id={titleId}
             className="font-heading font-black text-sm sm:text-base uppercase tracking-tight text-black leading-tight"
           >
             {title}
           </h3>
-          <div className="mt-4 sm:mt-5">{children}</div>
+          <div className="mt-2.5 sm:mt-5">{children}</div>
         </div>
       </div>
     </article>
