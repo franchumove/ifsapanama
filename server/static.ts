@@ -12,10 +12,12 @@ export function serveStatic(app: Express) {
 
   app.use(
     express.static(distPath, {
-      maxAge: "7d",
       setHeaders: (res, filePath) => {
-        // Assets con hash (vite) se pueden cachear de forma inmutable
-        if (filePath.includes("/assets/")) {
+        // index.html debe ser no-cache para que los despliegues tomen efecto inmediato
+        if (filePath.endsWith("index.html")) {
+          res.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
+        } else if (filePath.includes("/assets/")) {
+          // Assets con hash (vite) se pueden cachear de forma inmutable
           res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
         } else if (filePath.match(/\.(jpg|jpeg|png|webp|svg|mp4|webm)$/i)) {
           res.setHeader("Cache-Control", "public, max-age=604800, stale-while-revalidate=86400");
@@ -26,6 +28,7 @@ export function serveStatic(app: Express) {
 
   // fall through to index.html if the file doesn't exist
   app.use("*", (_req, res) => {
+    res.setHeader("Cache-Control", "no-cache, no-store, must-revalidate");
     res.sendFile(path.resolve(distPath, "index.html"));
   });
 }
