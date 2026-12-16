@@ -9,13 +9,12 @@ export const projects: (Project & { isDesarrolloMenor?: boolean })[] = [
     "typeLabel": "INFRAESTRUCTURA OBRA CIVIL",
     "isDesarrolloMenor": false,
     "location": "BANCO NACIONAL",
-    "thumbnail": "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-1.jpg",
+    "thumbnail": "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-3.jpg",
     "gallery": [
-      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-1.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-2.jpg",
       "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-3.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-4.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-5.jpg"
+      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-2.jpg",
+      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-5.jpg",
+      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-1.jpg"
     ],
     "challenge": "",
     "solution": "",
@@ -90,16 +89,14 @@ export const projects: (Project & { isDesarrolloMenor?: boolean })[] = [
     "typeLabel": "INFRAESTRUCTURA OBRA CIVIL",
     "isDesarrolloMenor": false,
     "location": "LA LOMA",
-    "thumbnail": "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-1.jpg",
+    "thumbnail": "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-8.jpg",
     "gallery": [
-      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-1.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-2.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-3.jpg",
+      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-8.jpg",
       "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-4.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-5.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-6.jpg",
       "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-7.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-8.jpg"
+      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-6.jpg",
+      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-5.jpg",
+      "/images/projects/dise-o-calculo-y-construccion-muro-de-contencion/dise-o-calculo-y-construccion-muro-de-contencion-3.jpg"
     ],
     "challenge": "",
     "solution": "",
@@ -677,6 +674,7 @@ export const projects: (Project & { isDesarrolloMenor?: boolean })[] = [
     "gallery": [
       "/images/projects/refrivialpa/refrivialpa-1.jpg",
       "/images/projects/refrivialpa/refrivialpa-2.jpg",
+      "/images/projects/refrivialpa/refrivialpa-3.jpg",
       "/images/projects/refrivialpa/refrivialpa-4.jpg",
       "/images/projects/refrivialpa/refrivialpa-5.jpg"
     ],

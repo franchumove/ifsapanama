@@ -121,8 +121,8 @@ export default function ProyectoDetalle() {
               <h2 className="text-white font-bold text-lg sm:text-xl mb-6 uppercase">Galería del Proceso</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {project.gallery.map((img, idx) => (
-                  <div key={idx} className="aspect-video overflow-hidden rounded-lg">
-                    <img src={img} alt={`Galería ${idx + 1}`} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+                  <div key={idx} className="aspect-video overflow-hidden rounded-lg bg-black/50 flex items-center justify-center">
+                    <img src={img} alt={`Galería ${idx + 1}`} className="w-full h-full object-contain hover:scale-105 transition-transform duration-500" loading="lazy" />
                   </div>
                 ))}
               </div>

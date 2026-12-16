@@ -33,7 +33,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              ["+6 AÑOS", "DE EXPERIENCIA"],
+              ["+10 AÑOS", "DE EXPERIENCIA"],
               ["SÓLIDA", "INFRAESTRUCTURA OPERATIVA"],
               ["CALIFICADO", "EQUIPO TÉCNICO"],
             ].map(([value, label]) => (
