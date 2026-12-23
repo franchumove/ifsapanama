@@ -9,12 +9,12 @@ export const projects: (Project & { isDesarrolloMenor?: boolean })[] = [
     "typeLabel": "INFRAESTRUCTURA OBRA CIVIL",
     "isDesarrolloMenor": false,
     "location": "BANCO NACIONAL",
-    "thumbnail": "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-3.jpg",
+    "thumbnail": "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-1.jpg",
     "gallery": [
-      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-3.jpg",
+      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-1.jpg",
       "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-2.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-5.jpg",
-      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-1.jpg"
+      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-3.jpg",
+      "/images/projects/dise-o-calculo-y-construccion-de-desvio-pila-e-11/dise-o-calculo-y-construccion-de-desvio-pila-e-11-4.jpg"
     ],
     "challenge": "",
     "solution": "",
