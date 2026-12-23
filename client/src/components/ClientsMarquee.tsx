@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 export function ClientsMarquee() {
-  const logos = Array.from({ length: 9 }).map((_, i) => `/images/clientes/cliente-${i + 1}.png?v=2`);
+  const logos = Array.from({ length: 9 }).map((_, i) => `/images/clientes/cliente-${i + 1}.png?v=3`);
   
   // We duplicate the logos array to create an infinite scroll effect
   const repeatedLogos = [...logos, ...logos, ...logos];
