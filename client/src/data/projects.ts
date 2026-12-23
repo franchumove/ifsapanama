@@ -289,7 +289,7 @@ export const projects: (Project & { isDesarrolloMenor?: boolean })[] = [
     ]
   },
   {
-    "title": "REHABILITACIÓN U PANAM",
+    "title": "REHABILITACIÓN UNIVERSIDAD DE PANAMÁ",
     "slug": "rehabilitacion-u-panama",
     "client": "UNIVERSIDAD DE PANAMÁ",
     "category": "obra-civil",

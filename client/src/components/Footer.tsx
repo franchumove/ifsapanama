@@ -35,9 +35,9 @@ export function Footer() {
                 <Phone className="h-5 w-5 text-white" />
                 <span className="text-base font-black">(507) 397-2914</span>
               </a>
-              <a href="mailto:fillette@ifsapanama.com" className="flex items-center gap-4 text-white hover:text-[#FF9B26] transition-colors group">
+              <a href="mailto:administración@ifsapanama.com" className="flex items-center gap-4 text-white hover:text-[#FF9B26] transition-colors group">
                 <Mail className="h-5 w-5 text-white" />
-                <span className="text-base font-black uppercase tracking-tight">fillette@ifsapanama.com</span>
+                <span className="text-base font-black uppercase tracking-tight">administración@ifsapanama.com</span>
               </a>
               <div className="flex items-start gap-4 text-white group">
                 <MapPin className="h-5 w-5 text-white mt-1" />
