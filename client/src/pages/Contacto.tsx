@@ -154,7 +154,7 @@ export default function Contacto() {
                       </a>
 
                       <a
-                        href="mailto:administración@ifsapanama.com"
+                        href="mailto:administracion@ifsapanama.com"
                         className="flex items-center gap-3 text-white/80 hover:text-[#FF9B26] transition-colors"
                         data-testid="link-contact-email"
                       >
@@ -166,7 +166,7 @@ export default function Contacto() {
                             Email
                           </p>
                           <p className="text-white font-black text-xs sm:text-sm break-all">
-                            administración@ifsapanama.com
+                            administracion@ifsapanama.com
                           </p>
                         </div>
                       </a>
